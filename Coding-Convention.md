@@ -26,7 +26,7 @@ let actionSheet = UIActionSheet(
 )
 ```
 
-- 단, 파라미터에 클로저가 2개 이상 존재하는 경우에는 무조건 내려쓰기합니다.
+- 단, 파라미터에 클로저가 3개 이상 존재하는 경우에는 무조건 내려쓰기합니다.
 
 ```swift
 UIView.animate(
